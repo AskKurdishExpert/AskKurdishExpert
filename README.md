@@ -1,59 +1,61 @@
 # AKX // Ask the Kurdish Expert
 
-> **Digital Emergency Desk for Kurdish, Arabic and German-speaking communities.**
-> Practical technology help, cybersecurity awareness, digital tools, AI workflows, and clear step-by-step guides.
+> **Professional Digital Support Specialist focused on IT help, cybersecurity awareness, AI tools, and multilingual digital education.**
+> Helping Kurdish, Arabic, German, and English-speaking communities understand technology clearly, safely, and practically.
 
 ---
 
-## 👋 About AKX
+## 👋 About Me
 
-**Ask the Kurdish Expert — اسأل الخبير الكردي** is a digital knowledge and support initiative focused on making technology clear, practical, and useful for everyday people, families, students, small businesses, and creators.
+I am the creator of **AKX — Ask the Kurdish Expert / اسأل الخبير الكردي**, a professional digital support and knowledge initiative based in Germany.
 
-We simplify complex digital topics into clear guidance, visual explainers, and practical tools.
+My work focuses on simplifying technology for everyday users, families, students, creators, and small businesses. I create practical guides, digital awareness content, AI workflows, and step-by-step solutions for common technical problems.
+
+I believe technology should be clear, useful, ethical, and accessible — especially for multilingual communities that need reliable explanations in their own language.
 
 **Core languages:** Kurdish • Arabic • German • English
-**Main focus:** IT support • Cybersecurity awareness • AI tools • Web design • Digital education • Community support
+**Main focus:** IT Support • Cybersecurity Awareness • AI Tools • Web Design • Digital Education • Community Support
 
 ---
 
-## 🎯 Mission
+## 🎯 Professional Mission
 
-To help people understand, protect, and improve their digital life through:
+My mission is to help people understand, protect, and improve their digital life through:
 
 * clear technical explanations
-* privacy and security awareness
 * practical troubleshooting guides
+* privacy and security awareness
 * responsible OSINT education
 * AI-powered productivity workflows
-* accessible multilingual digital content
+* multilingual digital learning content
 
 ---
 
-## 🧩 What We Build
+## 🧩 What I Do
 
-### 🛠 IT & Troubleshooting Guides
+### 🛠 IT Support & Troubleshooting
 
-Windows repair, device setup, browser issues, backup strategy, network basics, mobile security, and everyday digital problem solving.
+I create practical guides for Windows repair, device setup, browser problems, backups, network basics, mobile security, and everyday digital problem solving.
 
 ### 🔐 Cybersecurity Awareness
 
-Phishing protection, account security, password hygiene, 2FA, scam detection, privacy basics, and safe digital behavior.
+I explain phishing protection, account security, password hygiene, two-factor authentication, scam detection, privacy basics, and safer digital behavior.
 
-### 🤖 AI & Automation Tools
+### 🤖 AI Tools & Workflow Design
 
-Prompt systems, AI assistants, workflow automation, learning tools, and content generation frameworks.
+I build and organize prompt systems, AI assistant workflows, automation concepts, learning tools, and content-generation frameworks.
 
 ### 🌐 Web & Digital Presence
 
-Landing pages, local SEO basics, small business web concepts, hosting guidance, and content strategy.
+I work on landing-page concepts, local SEO basics, small business web ideas, hosting guidance, and practical digital branding.
 
-### 📚 Educational Content
+### 📚 Multilingual Education
 
-Simple guides for families, children, students, and community members in Arabic, Kurdish, German, and English.
+I produce simple educational content for families, children, students, and community members in Arabic, Kurdish, German, and English.
 
 ---
 
-## 🚀 Featured Project Ideas
+## 🚀 AKX Project Areas
 
 ### `akx-digital-emergency-desk`
 
@@ -90,104 +92,71 @@ Community Support       ██████████
 
 ---
 
-## 🧰 Tech & Tools
+## 🧰 Tools & Technologies
 
 ```text
 Frontend:      HTML • CSS • JavaScript • React • Vite
 Design:        Canva • Figma concepts • Visual identity systems
-AI Workflow:   ChatGPT • prompt engineering • automation concepts
+AI Workflow:   ChatGPT • Prompt Engineering • automation concepts
 Security:      OSINT awareness • privacy basics • account protection
-Content:       Arabic/Kurdish/German educational posts
+Content:       Arabic • Kurdish • German • English educational posts
 Hosting:       GitHub Pages • Vercel • Cloudflare basics
 ```
 
 ---
 
-## 📌 AKX Content Style
+ AKX Working Style
 
-**AKX // DIGITAL EMERGENCY DESK** uses a clean, professional, diagnostic visual language:
+**AKX // DIGITAL EMERGENCY DESK** follows a clear and professional approach:
 
-* clear problem → clear solution
-* premium dark interface style
-* forensic but friendly structure
-* high readability Arabic typography
-* practical action steps
-* no fearmongering, no fake hacking drama
-
----
-
-## 🌍 Connect
-
-* Facebook: `https://facebook.com/your-page-link`
-* Website: `https://your-domain.com`
-* Email: `your-email@example.com`
-* GitHub: `https://github.com/your-username`
+* understand the problem
+* diagnose the cause
+* explain the solution clearly
+* give practical action steps
+* keep cybersecurity content ethical and responsible
+* avoid fearmongering, fake hacking drama, and misleading claims
 
 ---
 
-## 🛡 Responsible Use Notice
+ 🌍 Connect
+
+* **Facebook:** [https://www.facebook.com/share/1DaZAgAF3E/](https://www.facebook.com/share/1DaZAgAF3E/)
+* **GitHub:** [https://github.com/AskKurdishExpert](https://github.com/AskKurdishExpert)
+* **Website:** Coming soon
+* **Email:** Coming soon
+
+
+
+  Responsible Use Notice
 
 AKX content is educational and awareness-focused.
-Cybersecurity and OSINT materials are intended for privacy protection, learning, and ethical use only.
+Cybersecurity and OSINT materials are intended for privacy protection, learning, ethical research, and responsible digital awareness only.
 
----
 
-## 🇩🇪 Kurzprofil auf Deutsch
 
-**Ask the Kurdish Expert / اسأل الخبير الكردي** ist eine digitale Wissens- und Support-Plattform für praktische IT-Hilfe, digitale Sicherheit, KI-Tools und verständliche Technik-Erklärungen für die kurdisch-, arabisch-, deutsch- und englischsprachige Community.
+ Kurzprofil auf Deutsch
 
-Ziel ist es, digitale Probleme verständlich zu erklären, sichere Nutzung zu fördern und Menschen mit klaren Schritt-für-Schritt-Anleitungen zu unterstützen.
+Ich bin der Gründer von **AKX — Ask the Kurdish Expert / اسأل الخبير الكردي**, einer digitalen Wissens- und Support-Initiative für praktische IT-Hilfe, digitale Sicherheit, KI-Tools und verständliche Technik-Erklärungen.
 
----
+Mein Ziel ist es, komplexe digitale Themen einfach, sicher und praxisnah zu erklären — insbesondere für kurdisch-, arabisch-, deutsch- und englischsprachige Communities.
 
-## 🇸🇦 نبذة عربية قصيرة
 
-**اسأل الخبير الكردي AKX** منصة معرفية رقمية تساعد الناس على فهم التقنية وحل المشاكل الرقمية اليومية بطريقة واضحة، عملية، وآمنة.
 
-نقدّم محتوى عن إصلاح مشاكل الكمبيوتر، حماية الحسابات، الخصوصية، أدوات الذكاء الاصطناعي، تصميم المواقع، والتوعية الرقمية للعائلات والمجتمع.
+ نبذة عربية قصيرة
 
----
+أنا مؤسس **اسأل الخبير الكردي AKX**، وهي مبادرة رقمية تهدف إلى مساعدة الناس على فهم التقنية وحل المشاكل الرقمية اليومية بطريقة واضحة، عملية، وآمنة.
 
-## ⭐ Suggested GitHub Profile Tagline
+أقدّم محتوى عن إصلاح مشاكل الكمبيوتر، حماية الحسابات، الخصوصية، أدوات الذكاء الاصطناعي، تصميم المواقع، والتوعية الرقمية للعائلات والمجتمع.
 
-```text
-AKX // Digital Emergency Desk — IT Support, Cyber Awareness, AI Tools & Multilingual Digital Education
-```
 
----
 
-## 📂 Recommended Repository Structure
+  Current Focus
 
-```text
-ask-kurdish-expert/
-├── README.md
-├── guides/
-│   ├── windows-repair.md
-│   ├── account-security.md
-│   ├── phishing-awareness.md
-│   └── family-digital-safety.md
-├── prompts/
-│   ├── arabic-social-posts.md
-│   ├── admin-letters-de.md
-│   └── ai-tools.md
-├── visuals/
-│   └── akx-brand-style.md
-└── website/
-    ├── index.html
-    ├── style.css
-    └── script.js
-```
-
----
-
-## ✅ Next Improvements
-
-* Add official AKX logo/banner
-* Add Facebook and website links
-* Create first public repositories
-* Add bilingual guides
-* Publish a simple GitHub Pages website
-* Use consistent AKX visual identity across all repositories
+* Building the official AKX GitHub profile
+* Creating public repositories for digital guides and tools
+* Publishing bilingual Arabic/German educational content
+* Developing a simple GitHub Pages website for AKX
+* Building a consistent professional AKX visual identity
 
 ---
 
